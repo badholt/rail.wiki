@@ -1,4 +1,3 @@
-# Running an Experiment Session
 Implementation of a behavioral paradigm in RAIL may be accomplished multiple ways using RAIL's customizable and modular UI.  However, for simplicity, an example of a single approach to a given paradigm is provided in the example below.
 
 ## Definitions
@@ -13,7 +12,8 @@ In the RAIL system, every experiment is comprised of modular components organize
 "Stage" refers to discrete states within an individual _trial_, in which outputs are delivered and inputs measured according to a set of preconfigured parameters.
 
 ## Implementation Example
-![Behavioral Training Paradigm](https://ibb.co/VVzGCsh)
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/shapingII.png)
+
 The paradigm shown above, Shaping II, as featured in Wen-Kai You's..., involves the presentation of both a visual and auditory cue, followed by another auditory cue, reward delivery, and trial progression if an input is detected.
 
 In this example, the inputs and outputs are organized into a single stage.  Progression is controlled by a set of conditional statements, dictating what conditions must be met in order to display chosen outputs, such as the auditory tone.
