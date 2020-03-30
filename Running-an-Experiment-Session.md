@@ -25,9 +25,17 @@ As featured in Wen-Kai You's..., the paradigm above involves the presentation of
 In this example, the inputs and outputs are organized into a single stage.  Progression is controlled by a set of conditional statements, dictating what conditions must be met in order to display chosen outputs, such as the auditory tone.
 
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_session.PNG)
+
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_stages.PNG)
 
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_conditions.PNG)
+
+## Devices
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_devices.PNG)
+
+## Subjects
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_subjects.PNG)
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_cross.PNG)
 
 ## Templates
 When creating a new experiment within RAIL, users may select from a series of default templates during experiment setup.  However, all template parameters may be reconfigured and saved as a new template within the new experiment's home tab.  Templates are private, unique to each user, but an experiment administrator may choose to share templates with other authorized users.
