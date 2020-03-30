@@ -11,12 +11,24 @@ In the RAIL system, every experiment is comprised of modular components organize
 #### _3. Stage_
 "Stage" refers to discrete states within an individual _trial_, in which outputs are delivered and inputs measured according to a set of preconfigured parameters.
 
-## Implementation Example
-![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/shapingII.png)
+#### _Conditions_
+#### _Elements_
+#### _Inputs_
+#### _Outputs_
 
-The paradigm shown above, Shaping II, as featured in Wen-Kai You's..., involves the presentation of both a visual and auditory cue, followed by another auditory cue, reward delivery, and trial progression if an input is detected.
+## Implementation Example
+### Shaping II
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/figures/shapingII.png)
+
+As featured in Wen-Kai You's..., the paradigm above involves the presentation of both a visual and auditory cue, followed by another auditory cue, reward delivery, and trial progression if an input is detected.
 
 In this example, the inputs and outputs are organized into a single stage.  Progression is controlled by a set of conditional statements, dictating what conditions must be met in order to display chosen outputs, such as the auditory tone.
 
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_session.PNG)
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_stages.PNG)
+
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_conditions.PNG)
+
 ## Templates
 When creating a new experiment within RAIL, users may select from a series of default templates during experiment setup.  However, all template parameters may be reconfigured and saved as a new template within the new experiment's home tab.  Templates are private, unique to each user, but an experiment administrator may choose to share templates with other authorized users.
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_create.PNG)
