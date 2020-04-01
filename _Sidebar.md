@@ -1,5 +1,4 @@
 ***
-
 ### Getting Started
   1. [**`Installation`**](https://github.com/badholt/rail/wiki/Installation)
   2. [**`Creating an Account`**](https://github.com/badholt/rail/wiki)
