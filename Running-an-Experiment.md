@@ -16,7 +16,7 @@ Within each of these organizational categories, hardware and software events are
 ***
 
 ## Implementation Example - Shaping II
-### Inputting Session Information
+### Session Setup
 Session setup involves answering a series of straightforward questions:
 1. _Which **template** should be used for a session's base settings?_
 2. _Which **device(s)** should run a given session?_
@@ -28,7 +28,7 @@ Upon selection of a device in the device dropdown menu, a new dedicated subjects
 
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_session.PNG)
 
-### Inputting Stage and Trial Information
+### Stage and Trial Setup
 As featured in Wen-Kai You's..., the paradigm below trains rodents to associate the appearance of a zeroing cross with the delivery of an auditory tone (1s, 600Hz).  The paradigm involves the presentation of visual and auditory cues, tracking of rodent nose touches, and conditional water reward delivery and trial progression.
 
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/figures/shapingII.png)
@@ -62,6 +62,12 @@ If a port entry is detected or if 5 seconds pass without detection of a port ent
 
 In this example, the inputs and outputs of each trial will be organized into a single [stage](https://github.com/badholt/rail/wiki/Running-an-Experiment-Session/_edit#stage---one-of-several-discrete-states-within-a-trial-in-which-outputs-are-delivered-and-inputs-measured-according-to-a-set-of-preconfigured-parameters "") for simplicity.  Instead of packaging the results listed in the table above into an initial stage and results stages, then progressing through stages via conditions, we directly output responses whenever conditions are met.  In other words, each condition corresponds directly to a set of hardware and software events, instead of predefined stages.
 
-![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_stages.PNG)
+4. #### Inputting Information
 
-![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_conditions.PNG)
+Default templates come complete with several preconfigured [elements](https://github.com/badholt/rail/wiki/Running-an-Experiment-Session/_edit#elements---hardware-or-software-states-which-serve-as-a-basic-building-blocks-for-more-complex-stage-and-trial-operations-and-include-both-inputs-or-received-response-data-and-outputs-or-delivered-cues "hardware or software states, which serve as a basic building blocks for more complex stage and trial operations and include both inputs, or received response data, and outputs, or delivered cues") and [conditions](https://github.com/badholt/rail/wiki/Running-an-Experiment-Session/_edit#conditions---stage-specific-or-trial-specific-rules-determining-which-outputs-are-delivered-and-which-inputs-are-read-at-any-given-point-during-a-session "a stage-specific or trial-specific rules determining which outputs are delivered and which inputs are read at any given point during a session"), but elements may be removed or added using two dropdown title menus.  Simply, hover the cursor over the title "Elements" or "Inputs" to view a list of insertable modules.
+
+An expandable accordion will be added for each element inserted, displaying configurable values, which researchers may customize from session to session.
+
+> Time units are currently displayed in milliseconds, but a unit customization feature will be added in the future.
+
+![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/clip_stages.PNG)
