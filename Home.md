@@ -19,9 +19,13 @@ An experimenter account retains a bright display screen and is granted access to
 #### Signup Methods
 After navigating to the main RAIL application URL address (https://localhost:3000 by default), you should see the following landing page:
 
+![Landing Page](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_landing.PNG)
+
 You may register using a Google account or manually by click "Register" on the lower portion of the message window.  Then, complete the account registration form, selecting "Experimenter" if creating an account for a researcher and "Device" if creating an account for a device, such as a RAIL box.
 
 > All usernames will be tied only to the local network, so more generic usernames, such as "Box1" or "Jane," may be used without conflict!
+
+![Account Registration](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_register.PNG)
 
 ### Creating an Experiment
 While logged into an Experimenter account, select the "+" icon located in the top left corner of your browser to navigate to the experiment creation page.
