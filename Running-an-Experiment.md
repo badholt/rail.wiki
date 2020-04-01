@@ -2,17 +2,16 @@ Implementation of a behavioral paradigm may be accomplished multiple ways within
 
 ***
 
-## Definitions
+###  Definitions
 In the RAIL system, every experiment is comprised of modular components organized into **3 distinct categories**:
 
-1. #### **`Session`** - a single run of an experiment, which contains several trials and controls progression between trials
-2. #### **`Trial`** - one of several discrete tests of a behavioral training paradigm within a session, which contains several stages and controls progression between stages
-3. #### **`Stage`** - one of several discrete states within a trial, in which outputs are delivered and inputs measured according to a set of preconfigured parameters
+1. ##### **`Session`** - a single run of an experiment, which contains several trials and controls progression between trials
+2. ##### **`Trial`** - one of several discrete tests of a behavioral training paradigm within a session, which contains several stages and controls progression between stages
+3. ##### **`Stage`** - one of several discrete states within a trial, in which outputs are delivered and inputs measured according to a set of preconfigured parameters
 
 Within each of these organizational categories, hardware and software events are linked to one another through a series of logical rules:
-* #### **`Elements`** - hardware or software states, which serve as a basic building blocks for more complex stage and trial operations and include both inputs, or received response data, and outputs, or delivered cues
-
-* #### **`Conditions`** - stage-specific or trial-specific rules determining which outputs are delivered and which inputs are read at any given point during a session
+* ##### **`Elements`** - hardware or software states, which serve as a basic building blocks for more complex stage and trial operations and include both inputs, or received response data, and outputs, or delivered cues
+* ##### **`Conditions`** - stage-specific or trial-specific rules determining which outputs are delivered and which inputs are read at any given point during a session
 
 ***
 
