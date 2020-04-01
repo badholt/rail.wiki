@@ -15,7 +15,7 @@ Within each of these organizational categories, hardware and software events are
 
 ***
 
-## Implementation Example - Shaping II
+## Implementation Example - "Shaping II"
 ### Session Setup
 Session setup involves answering a series of straightforward questions:
 1. _Which **template** should be used for a session's base settings?_
