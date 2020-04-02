@@ -3,9 +3,6 @@
 
 > Please view our [Installation guide](https://github.com/badholt/rail/wiki/Installation "RAIL Installation") to set up RAIL on your devices, and view our guide for [Running an Experiment](https://github.com/badholt/rail/wiki/Running-an-Experiment "Running RAIL") to get started collecting data.
 
-> For hardware support, download detailed hardware schematics and 3D-printing files [here](https://badholt.github.io/rail/ "R A I L").
-###### Schematics
-* [`reward port`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_port.ai)
 
 ### Creating an Account
 #### Account Types
@@ -37,3 +34,9 @@ While logged into an Experimenter account, select the "+" icon located in the to
 Simply, select a default template from the templates dropdown menu, enter the experiment title and the first and last name of the experiment's Principal Investigator, and then press "Create."
 
 A new tab should appear within the RAIL navigation bar.  Selecting this tab takes you to the main experiment page, where sessions may be run, data reviewed, and experiment settings changed.
+
+### Hardware
+##### Schematics
+* [`ceiling`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_ceiling.PNG)
+* [`reward port`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_port.PNG)
+* [`tube`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_tube.PNG)
