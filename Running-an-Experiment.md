@@ -29,7 +29,7 @@ Upon selection of a device in the device dropdown menu, a new dedicated subjects
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_session.PNG)
 
 ### Stage and Trial Setup
-As featured in Wen-Kai You's..., the paradigm below trains rodents to associate the appearance of a zeroing cross with the delivery of an auditory tone (1s, 600Hz).  The paradigm involves the presentation of visual and auditory cues, tracking of rodent nose touches, and conditional water reward delivery and trial progression.
+As featured in a recent paper (You et al, Nat Comm, 2020, [in press](https://doi.org/10.1101/550822)), the paradigm below trains rodents to associate the appearance of a zeroing cross with the delivery of an auditory tone (1s, 600Hz).  The paradigm involves the presentation of visual and auditory cues, tracking of rodent nose touches, and conditional water reward delivery and trial progression.
 
 ![Behavioral Training Paradigm](https://github.com/badholt/rail/blob/master/docs/images/figures/shapingII.png)
 
