@@ -37,6 +37,6 @@ A new tab should appear within the RAIL navigation bar.  Selecting this tab take
 
 ### Hardware
 ##### Schematics
-* [`ceiling`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_ceiling.PNG)
-* [`reward port`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_port.PNG)
-* [`tube`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_tube.PNG)
+* [`ceiling`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_ceiling.png)
+* [`reward port`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_port.png)
+* [`tube`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_tube.png)
