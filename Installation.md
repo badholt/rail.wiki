@@ -1,14 +1,16 @@
-# One-Time Setup
+| One-Time Setup ❕ |
+|---|
+
 Installation of the Rodent Automated and Integrated Learning system requires one-time setup of 2 device components:
 1. The **Hub**, serving both the web-based application and the database for storing received data
 2. The **Box**, the device(s) rodents interact with during each experiment session
 
-## Installing the Hub
-### 1. Install System Requirements
+## 💻  Installing the Hub
+### 1️⃣ Install System Requirements
 - [Install Meteor](https://www.meteor.com/install)
 - [Install Git](https://git-scm.com/download/win)
 
-### 2. Install the RAIL Application
+### 2️⃣ Install the RAIL Application
 1. Open command line, `cmd.exe`, and [clone RAIL repository](https://github.com/thebadh/rail)
 `git clone https://github.com/thebadh/rail.git`
 2. Create meteor app folders:
@@ -24,7 +26,7 @@ Installation of the Rodent Automated and Integrated Learning system requires one
 `meteor --settings private/settings.json`
 
 
-## Installing the Box
+## 📦  Installing the Box
 Each box used in experiment sessions needs to be setup according to the following instructions:
 
 **Software**
@@ -37,6 +39,9 @@ Each box used in experiment sessions needs to be setup according to the followin
 6. `Reboot`
 
 **Hardware**
+
+| [🛠](https://github.com/badholt/rail/wiki/Hardware) | View our [Hardware](https://github.com/badholt/rail/wiki/Hardware) page for a complete parts list + assembly instructions
+|---|---|
 
 1. [Assemble Raspberry Pi touchscreen interface](https://www.element14.com/community/docs/DOC-78156?ICID=rpiaccsy-access-products)
 2. Plug `IR Touchscreen` into **USB** port
