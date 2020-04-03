@@ -1,11 +1,14 @@
-# Welcome to the RAIL wiki!
-## Getting Started
+# <sub>Getting Started with the</sub><br>[R]()odent [A]()utomated and [I]()ntegrated [L]()earning (RAIL) System
 
-> Please view our [Installation guide](https://github.com/badholt/rail/wiki/Installation "RAIL Installation") to set up RAIL on your devices, and view our guide for [Running an Experiment](https://github.com/badholt/rail/wiki/Running-an-Experiment "Running RAIL") to get started collecting data.
+| [📦](https://github.com/badholt/rail/wiki/Installation "RAIL Installation") | View our [Installation](https://github.com/badholt/rail/wiki/Installation "RAIL Installation") guide to set up RAIL on your devices
+|---|---|
+
+| [⚗️](https://github.com/badholt/rail/wiki/Running-an-Experiment "Running RAIL") | View our guide for [Running an Experiment](https://github.com/badholt/rail/wiki/Running-an-Experiment "Running RAIL") to start collecting data
+|---|---|
 
 
-### Creating an Account
-#### Account Types
+## Creating an Account
+### Account Types
 There are **2 types** of user accounts:
 1. **`Device`** - intended for use within RAIL boxes or devices.
 
@@ -15,7 +18,7 @@ After a device account logs in, the device’s IP address is stored within its u
 
 An experimenter account retains a bright display screen and is granted access to the database and system management functions, such as experiment or session creation and viewing collected data, user profiles, or configuration settings.
 
-#### Signup Methods
+### Signup Methods
 After navigating to the main RAIL application URL address (https://localhost:3000 by default), you should see the following landing page:
 
 ![Landing Page](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_landing.PNG)
@@ -26,7 +29,7 @@ You may register using a Google account or manually by click "Register" on the l
 
 ![Account Registration](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_register.PNG)
 
-### Creating an Experiment
+## Creating an Experiment
 While logged into an Experimenter account, select the "+" icon located in the top left corner of your browser to navigate to the experiment creation page.
 
 ![Experiment Creation](https://github.com/badholt/rail/blob/master/docs/images/screenshots/page_create.PNG)
@@ -34,9 +37,3 @@ While logged into an Experimenter account, select the "+" icon located in the to
 Simply, select a default template from the templates dropdown menu, enter the experiment title and the first and last name of the experiment's Principal Investigator, and then press "Create."
 
 A new tab should appear within the RAIL navigation bar.  Selecting this tab takes you to the main experiment page, where sessions may be run, data reviewed, and experiment settings changed.
-
-### Hardware
-##### Schematics
-* [`ceiling`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_ceiling.png)
-* [`reward port`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_port.png)
-* [`tube`](https://github.com/badholt/rail/raw/master/docs/images/schematics/schematic_tube.png)
