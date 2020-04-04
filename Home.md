@@ -1,11 +1,13 @@
-The Rodent Automated and Integrated Learning (RAIL) platform, an inexpensive, reliable, and scalable system for providing automated rewards, punishments, and stimuli as necessary for training rodents on a chosen behavioral paradigm.
+# The [R]()odent [A]()utomated and [I]()ntegrated [L]()earning (RAIL) System
 
-By leveraging the power of web development tools, open source software, and Internet of Things (IoT) hardware, mass behavioral training is easily configured, implemented, and monitored.
+The **Rodent Automated and Integrated Learning (RAIL)** system is an inexpensive, reliable, and scalable system for providing automated rewards, punishments, and stimuli as necessary for training rodents on a chosen behavioral paradigm.
+
+By leveraging the power of web development tools, open source software, and Internet of Things (IoT) hardware, mass behavioral training is easily configured, implemented, and monitored with RAIL.
 
 | 👩‍🔧 | Automated | 💠 | Modular | 🎛 | Flexible | 🌐 | Scalable | 💰 | Inexpensive |
 |---|---|---|---|---|---|---|---|---|---|
 
-# <sub>Getting Started with the</sub><br>[R]()odent [A]()utomated and [I]()ntegrated [L]()earning (RAIL) System
+## Getting Started
 
 | [🔨 ](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") | 1️⃣  View our [Hardware Assembly](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") guide to build your first box
 |---|---|
