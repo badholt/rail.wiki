@@ -12,13 +12,13 @@ By leveraging the power of web development tools, open source software, and Inte
 | [🔨 ](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") | 1️⃣  View our [Hardware Assembly](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") guide to build your first box
 |---|---|
 
-| [👥 ](https://github.com/badholt/rail/wiki/Accounts "Create an Account") | 2️⃣ View [Creating an Account](https://github.com/badholt/rail/wiki/Accounts "Create an Account") to set up new user accounts
+| [📦](https://github.com/badholt/rail/wiki/Installation "RAIL Software Installation") | 2️⃣ View our [Software Installation](https://github.com/badholt/rail/wiki/Installation "RAIL Software Installation") guide to install RAIL on your devices
 |---|---|
 
-| [⭐️](https://github.com/badholt/rail/wiki/Create "Create an Experiment") | 3️⃣ View [Creating an Experiment](https://github.com/badholt/rail/wiki/Create "Create an Experiment") to begin a new project
+| [👥 ](https://github.com/badholt/rail/wiki/Accounts "Create an Account") | 3️⃣ View [Creating an Account](https://github.com/badholt/rail/wiki/Accounts "Create an Account") to set up new user accounts
 |---|---|
 
-| [📦](https://github.com/badholt/rail/wiki/Installation "RAIL Software Installation") | 4️⃣ View our [Software Installation](https://github.com/badholt/rail/wiki/Installation "RAIL Software Installation") guide to install RAIL on your devices
+| [⭐️](https://github.com/badholt/rail/wiki/Create "Create an Experiment") | 4️⃣ View [Creating an Experiment](https://github.com/badholt/rail/wiki/Create "Create an Experiment") to begin a new project
 |---|---|
 
 | [⚗️](https://github.com/badholt/rail/wiki/Experiments "Running RAIL") | 5️⃣ View our guide for [Running an Experiment](https://github.com/badholt/rail/wiki/Experiments "Running RAIL") to start collecting data
