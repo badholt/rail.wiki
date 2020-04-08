@@ -13,12 +13,6 @@
 | Ceiling \[[`📐 - schematics`](https://github.com/badholt/rail/raw/master/docs/images/schematics/ceiling.png), `📦  - 3D printing files`\] |
 | Behavior Tube \[[`📐 - schematics`](https://github.com/badholt/rail/raw/master/docs/images/schematics/tube.png), `📦  - 3D printing files`\] |
 
-
-## 🔉 Audio
-| Purchases |
-|---|
-| [Mini Computer Stereo Speakers](https://www.amazon.com/GOgroove-Acrylic-Powered-Speakers-SonaVERSE/dp/B00FW3KZNM) |
-
 ## ☝️ Touch
 | Purchases |
 |---|
@@ -30,3 +24,8 @@
 | [BrightPi White and IR Camera Light](https://uk.pi-supply.com/products/bright-pi-bright-white-ir-camera-light-raspberry-pi) |
 | [5mp Night Vision Fisheye Camera](https://www.amazon.com/MakerFocus-Wide-Angle-Automatically-Day-Vision-Night-Vision/dp/B07DPNDP6R) |
 | [Raspberry Pi 7" Touchscreen Display](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I) |
+
+## 🔉 Audio
+| Purchases |
+|---|
+| [Mini Computer Stereo Speakers](https://www.amazon.com/GOgroove-Acrylic-Powered-Speakers-SonaVERSE/dp/B00FW3KZNM) |
