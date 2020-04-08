@@ -1,6 +1,6 @@
 # The [R]()odent [A]()utomated and [I]()ntegrated [L]()earning (RAIL) System
 
-The **Rodent Automated and Integrated Learning (RAIL)** system is an inexpensive, reliable, and scalable system for providing automated rewards, punishments, and stimuli as necessary for training rodents on a chosen behavioral paradigm.
+The **Rodent Automated and Integrated Learning (RAIL)** system is an inexpensive, reliable, and scalable hardware and software system for presenting visual stimuli, and providing automated reinforcements in order to train mice on touchscreen-based complex visually-guided behavioral tasks.
 
 By leveraging the power of web development tools, open source software, and Internet of Things (IoT) hardware, mass behavioral training is easily configured, implemented, and monitored with RAIL.
 
