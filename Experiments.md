@@ -1,4 +1,4 @@
-# Running an Experiment
+# Creating an Experiment
 Implementation of a behavioral paradigm may be accomplished multiple ways within RAIL's customizable and modular UI.  However, for the sake of simplicity, an example of a single approach to a given paradigm is provided in the example below.
 
 ***
