@@ -1,20 +1,25 @@
-# Creating an Experiment
-Implementation of a behavioral paradigm may be accomplished multiple ways within RAIL's customizable and modular UI.  However, for the sake of simplicity, an example of a single approach to a given paradigm is provided in the example below.
+#  Definitions
+In the RAIL system, every **`Experiment`** is comprised of modular components organized into **3 distinct categories**:
 
-***
-
-###  Definitions
-In the RAIL system, every experiment is comprised of modular components organized into **3 distinct categories**:
-
-1. ##### **`Session`** - a single run of an experiment, which contains several trials and controls progression between trials
-2. ##### **`Trial`** - one of several discrete tests of a behavioral training paradigm within a session, which contains several stages and controls progression between stages
-3. ##### **`Stage`** - one of several discrete states within a trial, in which outputs are delivered and inputs measured according to a set of preconfigured parameters
+1. **`Session`** - _a single run of an experiment, which contains several trials and controls progression between trials_
+2. **`Trial`** - _one of several discrete tests of a behavioral training paradigm within a session, which contains several stages and controls progression between stages_
+3. **`Stage`** - _one of several discrete states within a trial, in which outputs are delivered and inputs measured according to a set of preconfigured parameters_
 
 Within each of these organizational categories, hardware and software events are linked to one another through a series of logical rules:
-* ##### **`Elements`** - hardware or software states, which serve as a basic building blocks for more complex stage and trial operations and include both inputs, or received response data, and outputs, or delivered cues
-* ##### **`Conditions`** - stage-specific or trial-specific rules determining which outputs are delivered and which inputs are read at any given point during a session
+* **`Elements`** - _hardware or software states, which serve as a basic building blocks for more complex stage and trial operations and include both inputs, or received response data, and outputs, or delivered cues_
+* **`Conditions`** - _stage-specific or trial-specific rules determining which outputs are delivered and which inputs are read at any given point during a session_
 
-***
+# Creating an Experiment
+1. Click on the ➕ symbol to open up the experiment creation page (as shown)
+2. 📋 Complete the new experiment form (as shown)
+3. ✔️ Submit the form
+
+# Creating a Session
+
+|🌐| 1️⃣ Navigate to the session creation page by selecting the menu tab with the appropriate experiment title
+|---|---|
+
+A behavioral paradigm may be implemented multiple ways within RAIL's customizable and modular UI.  However, for simplicity, a single approach is provided in the example below.
 
 ## Implementation Example - "Shaping II"
 ### Session Setup
