@@ -18,8 +18,8 @@ By leveraging the power of web development tools, open source software, and Inte
 | [👥 ](https://github.com/badholt/rail/wiki/Accounts "Create an Account") | 3️⃣ View [Creating an Account](https://github.com/badholt/rail/wiki/Accounts "Create an Account") to set up new user accounts
 |---|---|
 
-| [⭐️](https://github.com/badholt/rail/wiki/Create "Create an Experiment") | 4️⃣ View [Creating an Experiment](https://github.com/badholt/rail/wiki/Create "Create an Experiment") to begin a new project
+| [⭐️](https://github.com/badholt/rail/wiki/Experiments "Create an Experiment") | 4️⃣ View [Creating an Experiment](https://github.com/badholt/rail/wiki/Experiments "Create an Experiment") to begin a new project
 |---|---|
 
-| [⚗️](https://github.com/badholt/rail/wiki/Experiments "Running RAIL") | 5️⃣ View our guide for [Running an Experiment](https://github.com/badholt/rail/wiki/Experiments "Running RAIL") to start collecting data
+| [⚗️](https://github.com/badholt/rail/wiki/Sessions "Running RAIL") | 5️⃣ View our guide for [Running a Session](https://github.com/badholt/rail/wiki/Sessions "Running RAIL") to start collecting data
 |---|---|
