@@ -6,6 +6,6 @@
 [2️⃣📦 **`Installation`**](https://github.com/badholt/rail/wiki/Installation)<br>
 [3️⃣👤 **`Create Account`**](https://github.com/badholt/rail/wiki/Accounts)<br>
 [4️⃣⭐️ **`Create Experiment`**](https://github.com/badholt/rail/wiki/Experiments)<br>
-[5️⃣⚗️ **`Run Experiment`**](https://github.com/badholt/rail/wiki/Experiments)<br>
+[5️⃣⚗️ **`Run Session`**](https://github.com/badholt/rail/wiki/Sessions)<br>
 
 ***
