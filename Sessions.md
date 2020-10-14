@@ -4,6 +4,7 @@ These instructions detail the procedure for starting a RAIL Session *after* [one
 Possible bugs and their corresponding solutions are included alongside the instructions when relevant, designated by an expandable `❕ Troubleshooting` tag.
 
 ## 1️⃣ Running the Server
+<img src="https://badholt.github.io/rail/images/figures/devices.png" width=500>
 
 ### 💻 Server computer
 
@@ -56,11 +57,12 @@ Possible bugs and their corresponding solutions are included alongside the instr
 ## 2️⃣ Connecting Devices
 
 ### 🐁 Boxes
+<img src="https://badholt.github.io/rail/images/figures/power.png" width=500>
 
 1. Confirm all box components are plugged into the power strip:
-    + ✔️ pi
-    + ✔️ usb
-    + ✔️ reward
+    + ✔️ 1️⃣ pi
+    + ✔️ 2️⃣ usb
+    + ✔️ 3️⃣ reward
 2. 🔴 Power on the box by pressing the big **red button** on the master power strip (as shown) and confirming the red button is lit
 4. Confirm the box's Raspberry Pi has turned on:
     + ✔️ The red light is on, with a green light occasionally flashing
