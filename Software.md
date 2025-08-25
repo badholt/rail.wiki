@@ -8,6 +8,6 @@
 [exp-link]: https://github.com/badholt/rail/wiki/Experiments
 [exp-logo]: https://img.shields.io/badge/Create_an_Experiment-yellow?style=for-the-badge
 [session-link]: https://github.com/badholt/rail/wiki/Sessions
-[session-logo]: https://img.shields.io/badge/Create_a_Session-green?style=for-the-badge
+[session-logo]: https://img.shields.io/badge/Run_a_Session-green?style=for-the-badge
 [user-link]: https://github.com/badholt/rail/wiki/Accounts
 [user-logo]: https://img.shields.io/badge/Create_an_Account-blue?style=for-the-badge
