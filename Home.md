@@ -7,6 +7,10 @@ By leveraging the power of web development tools, open source software, and Inte
 | 👩‍🔧 | Automated | 💠 | Modular | 🎛 | Flexible | 🌐 | Scalable | 💰 | Inexpensive |
 |---|---|---|---|---|---|---|---|---|---|
 
+_This work was made possible by funding support from NIH R21MH128601 and the Alfred P. Sloan Foundation through the Johns Hopkins Open Source Software Fund (FOSSPRoF)._
+
+
+
 ## Getting Started
 
 | [🔨 ](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") | 1️⃣  View our [Hardware Assembly](https://github.com/badholt/rail/wiki/Hardware "Hardware Assembly") guide to build your first box
